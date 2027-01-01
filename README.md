@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="./my-avatar.png" width="120" alt="Manish Dhaye" />
+  <img src="https://raw.githubusercontent.com/Man-isH-07/Man-isH-07/main/my-avatar.png" width="120" alt="Manish Dhaye" />
 </p>
 <h1 align="center">Manish Dhaye</h1>
 <p align="center">
@@ -55,10 +55,10 @@ certifications:
 
 | Project | Highlights | Stack |
 | :--- | :--- | :--- |
-| [**Zero-Trust GenAI & RAG Platform on EKS**](https://github.com/Man-isH-07/eks-bedrock-llmops-platform) | Zero-Trust Agentic RAG & LLMOps platform on AWS EKS using Terraform (Pod Identity ABAC & PrivateLink to Bedrock), Argo CD GitOps, LiteLLM Gateway, Qdrant, Grafana LGTM + Alloy, and a ₹0 local `kind` runtime | `EKS` `Terraform` `Argo CD` `LangGraph` `Grafana` |
 | [**Multi-Protocol Health Microservice**](https://github.com/manishh-07/Multi-Protocol-Microservice-REST_gRPC_SSE_FastAPI) | Centralized health monitor serving REST (FastAPI), gRPC, and SSE simultaneously | `FastAPI` `gRPC` `SSE` `Docker` `Kubernetes` |
-| [**Advanced Task Manager**](https://github.com/Man-isH-07/TMS_using_Django_Celery_Flower_Redis_PostgreSQL) | Full-stack task manager with scheduled activation, Redis caching, Celery workers, and Flower monitoring | `Django` `Celery` `Redis` `PostgreSQL` `Docker` |
 | [**Mastodon Identity Service**](https://github.com/manishh-07/mastodon-identity-service) | Automated FastAPI service for Mastodon account creation, OAuth tokens, and password management | `FastAPI` `Docker` `OAuth` `Python` |
+| [**Zero-Trust GenAI & RAG Platform on EKS**](https://github.com/Man-isH-07/eks-bedrock-llmops-platform) | Zero-Trust Agentic RAG & LLMOps platform on AWS EKS using Terraform (Pod Identity ABAC & PrivateLink to Bedrock), Argo CD GitOps, LiteLLM Gateway, Qdrant, Grafana LGTM + Alloy, and a ₹0 local `kind` runtime | `EKS` `Terraform` `Argo CD` `LangGraph` `Grafana` |
+| [**Advanced Task Manager**](https://github.com/Man-isH-07/TMS_using_Django_Celery_Flower_Redis_PostgreSQL) | Full-stack task manager with scheduled activation, Redis caching, Celery workers, and Flower monitoring | `Django` `Celery` `Redis` `PostgreSQL` `Docker` |
 
 ---
 
@@ -73,6 +73,6 @@ certifications:
 ### GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Man-isH-07&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=Man-isH-07&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=manishh-07&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=manishh-07&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
 </p>
